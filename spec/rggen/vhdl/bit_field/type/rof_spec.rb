@@ -60,7 +60,7 @@ RSpec.describe 'bit_field/type/rof' do
             i_value           => slice(x"0", 1, 0),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -90,7 +90,7 @@ RSpec.describe 'bit_field/type/rof' do
             i_value           => slice(x"abcd", 16, 0),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -120,7 +120,7 @@ RSpec.describe 'bit_field/type/rof' do
             i_value           => slice(x"0", 1, 0),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -150,7 +150,7 @@ RSpec.describe 'bit_field/type/rof' do
             i_value           => slice(x"abcd", 16, 0),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
     end

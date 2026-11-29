@@ -250,7 +250,7 @@ RSpec.describe 'bit_field/type/wotrg' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_0_bit_field_0,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -282,7 +282,7 @@ RSpec.describe 'bit_field/type/wotrg' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_0_bit_field_1,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -314,7 +314,7 @@ RSpec.describe 'bit_field/type/wotrg' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_1_bit_field_0,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -346,7 +346,7 @@ RSpec.describe 'bit_field/type/wotrg' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_2_bit_field_0(4*(i)+3 downto 4*(i)),
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -378,7 +378,7 @@ RSpec.describe 'bit_field/type/wotrg' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_3_bit_field_0(4*(4*i+j)+3 downto 4*(4*i+j)),
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -410,7 +410,7 @@ RSpec.describe 'bit_field/type/wotrg' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_4_bit_field_0(4*(8*i+4*j+k)+3 downto 4*(8*i+4*j+k)),
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -442,7 +442,7 @@ RSpec.describe 'bit_field/type/wotrg' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_file_5_register_file_0_register_0_bit_field_0(4*(32*i+16*j+8*k+4*l+m)+3 downto 4*(32*i+16*j+8*k+4*l+m)),
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
     end

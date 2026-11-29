@@ -265,7 +265,7 @@ RSpec.describe 'register/vhdl_top' do
                 i_value           => (others => '0'),
                 i_mask            => (others => '1'),
                 o_value           => o_register_0_bit_field_0,
-                o_value_unmasked  => open
+                o_value_masked    => open
               );
           end block;
           g_bit_field_1: block
@@ -296,7 +296,7 @@ RSpec.describe 'register/vhdl_top' do
                 i_value           => (others => '0'),
                 i_mask            => (others => '1'),
                 o_value           => o_register_0_bit_field_1,
-                o_value_unmasked  => open
+                o_value_masked    => open
               );
           end block;
         end block;
@@ -412,7 +412,7 @@ RSpec.describe 'register/vhdl_top' do
                   i_value           => (others => '0'),
                   i_mask            => (others => '1'),
                   o_value           => o_register_2_bit_field_0(2*(i)+1 downto 2*(i)),
-                  o_value_unmasked  => open
+                  o_value_masked    => open
                 );
             end block;
             g_bit_field_1: block
@@ -443,7 +443,7 @@ RSpec.describe 'register/vhdl_top' do
                   i_value           => (others => '0'),
                   i_mask            => (others => '1'),
                   o_value           => o_register_2_bit_field_1(2*(i)+1 downto 2*(i)),
-                  o_value_unmasked  => open
+                  o_value_masked    => open
                 );
             end block;
           end generate;
@@ -524,7 +524,7 @@ RSpec.describe 'register/vhdl_top' do
                   i_value           => (others => '0'),
                   i_mask            => (others => '1'),
                   o_value           => o_register_3_bit_field_0(2*(i)+1 downto 2*(i)),
-                  o_value_unmasked  => open
+                  o_value_masked    => open
                 );
             end block;
             g_bit_field_1: block
@@ -555,7 +555,7 @@ RSpec.describe 'register/vhdl_top' do
                   i_value           => (others => '0'),
                   i_mask            => (others => '1'),
                   o_value           => o_register_3_bit_field_1(2*(i)+1 downto 2*(i)),
-                  o_value_unmasked  => open
+                  o_value_masked    => open
                 );
             end block;
           end generate;
@@ -643,7 +643,7 @@ RSpec.describe 'register/vhdl_top' do
                     i_value           => (others => '0'),
                     i_mask            => (others => '1'),
                     o_value           => o_register_4_bit_field_0(2*(2*i+j)+1 downto 2*(2*i+j)),
-                    o_value_unmasked  => open
+                    o_value_masked    => open
                   );
               end block;
               g_bit_field_1: block
@@ -674,7 +674,7 @@ RSpec.describe 'register/vhdl_top' do
                     i_value           => (others => '0'),
                     i_mask            => (others => '1'),
                     o_value           => o_register_4_bit_field_1(2*(2*i+j)+1 downto 2*(2*i+j)),
-                    o_value_unmasked  => open
+                    o_value_masked    => open
                   );
               end block;
             end generate;
@@ -754,7 +754,7 @@ RSpec.describe 'register/vhdl_top' do
                 i_value           => (others => '0'),
                 i_mask            => (others => '1'),
                 o_value           => o_register_5,
-                o_value_unmasked  => open
+                o_value_masked    => open
               );
           end block;
         end block;
@@ -836,7 +836,7 @@ RSpec.describe 'register/vhdl_top' do
                     i_value           => (others => '0'),
                     i_mask            => (others => '1'),
                     o_value           => o_register_file_6_register_file_0_register_0_bit_field_0(2*(8*i+4*j+2*k+l)+1 downto 2*(8*i+4*j+2*k+l)),
-                    o_value_unmasked  => open
+                    o_value_masked    => open
                   );
               end block;
             end generate;
@@ -918,7 +918,7 @@ RSpec.describe 'register/vhdl_top' do
                   i_value           => (others => '0'),
                   i_mask            => (others => '1'),
                   o_value           => o_register_file_7_register_file_0_register_0_bit_field_0(2*(2*i+j)+1 downto 2*(2*i+j)),
-                  o_value_unmasked  => open
+                  o_value_masked    => open
                 );
             end block;
           end generate;
