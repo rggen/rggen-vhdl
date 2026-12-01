@@ -27,5 +27,5 @@ u_bit_field: entity <%= library_name %>.rggen_bit_field
     i_value           => (others => '0'),
     i_mask            => <%= mask %>,
     o_value           => <%= value_out[loop_variables] %>,
-    o_value_unmasked  => <%= value_out_unmasked %>
+    o_value_masked    => <%= value_out_masked %>
   );

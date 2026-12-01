@@ -475,7 +475,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => i_register_0_bit_field_0,
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -506,7 +506,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => register_value(65 downto 65),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -537,7 +537,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => i_register_0_bit_field_2,
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -568,7 +568,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => register_value(87 downto 80),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -599,7 +599,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => i_register_2_bit_field_0,
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -630,7 +630,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => i_register_3_bit_field_0(4*(i)+3 downto 4*(i)),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -661,7 +661,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => register_value(263 downto 260),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -692,7 +692,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => register_value(256+8+4*i+3 downto 256+8+4*i),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -723,7 +723,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => i_register_5_bit_field_0(4*(2*i+j)+3 downto 4*(2*i+j)),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -754,7 +754,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => register_value(64*(9+i)+4+4*j+3 downto 64*(9+i)+4+4*j),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -785,7 +785,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => register_value(839 downto 836),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -816,7 +816,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => i_register_8_bit_field_0(4*(4*i+2*j+k)+3 downto 4*(4*i+2*j+k)),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -847,7 +847,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => register_value(64*(18+2*i+j)+4+4*k+3 downto 64*(18+2*i+j)+4+4*k),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -878,7 +878,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => register_value(1415 downto 1412),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -909,7 +909,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => i_register_file_11_register_file_0_register_0_bit_field_0(4*(16*i+8*j+4*k+2*l+m)+3 downto 4*(16*i+8*j+4*k+2*l+m)),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -940,7 +940,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => register_value(64*(39+5*(2*i+j)+2*k+l)+4+4*m+3 downto 64*(39+5*(2*i+j)+2*k+l)+4+4*m),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -971,7 +971,7 @@ RSpec.describe 'bit_field/type/rotrg' do
             i_value           => register_value(64*(39+5*(2*i+j)+4)+4+3 downto 64*(39+5*(2*i+j)+4)+4),
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
     end

@@ -33,5 +33,5 @@ u_bit_field: entity <%= library_name %>.rggen_bit_field
     i_value           => <%= input_port(:value_in) %>,
     i_mask            => (others => '1'),
     o_value           => <%= output_port(:value_out) %>,
-    o_value_unmasked  => open
+    o_value_masked    => open
   );

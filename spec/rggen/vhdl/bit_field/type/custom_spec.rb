@@ -243,7 +243,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_0_bit_field_0,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -283,7 +283,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_1_bit_field_0,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -323,7 +323,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_1_bit_field_1,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -363,7 +363,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_1_bit_field_2,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -403,7 +403,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_1_bit_field_3,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -443,7 +443,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => i_register_2_bit_field_0,
             i_mask            => (others => '1'),
             o_value           => open,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -483,7 +483,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_2_bit_field_1,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -523,7 +523,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_2_bit_field_2,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -563,7 +563,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_2_bit_field_3,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -603,7 +603,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_2_bit_field_4,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -643,7 +643,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_2_bit_field_5,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -683,7 +683,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_2_bit_field_6,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -723,7 +723,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_2_bit_field_7,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -763,7 +763,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_2_bit_field_8,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -803,7 +803,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_2_bit_field_9,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -843,7 +843,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_3_bit_field_0,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -883,7 +883,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_4_bit_field_0,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -923,7 +923,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_4_bit_field_1,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -963,7 +963,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_4_bit_field_2,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -1003,7 +1003,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_5_bit_field_0,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
 
@@ -1043,7 +1043,7 @@ RSpec.describe 'bit_field/type/custom' do
             i_value           => (others => '0'),
             i_mask            => (others => '1'),
             o_value           => o_register_5_bit_field_1,
-            o_value_unmasked  => open
+            o_value_masked    => open
           );
       CODE
     end
