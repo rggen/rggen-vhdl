@@ -37,6 +37,7 @@ RgGen.setup_plugin :'rggen-vhdl' do |plugin|
     'vhdl/register/type/indirect',
     'vhdl/register/type/maskable',
     'vhdl/register/type/rw',
+    'vhdl/register/interrupt',
     'vhdl/bit_field/vhdl_top',
     'vhdl/bit_field/type',
     'vhdl/bit_field/type/counter',
